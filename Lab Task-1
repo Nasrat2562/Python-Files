@@ -1,0 +1,617 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPGlyLQuwk6I8ZbfWJMBNIl",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Nasrat2562/Python-Files/blob/main/Lab%20Task-1\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "RjsSp01vIWWL",
+        "outputId": "30f3081c-7e85-4f3b-f083-631b4bfd00ba"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "20.39542143600416\n",
+            "abcd\n"
+          ]
+        }
+      ],
+      "source": [
+        "weight = 49\n",
+        "height = 1.55\n",
+        "BMI = (weight)/height**2\n",
+        "\n",
+        "print(BMI)\n",
+        "type(BMI)\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "sum = \"ab\"+ \"cd\"\n",
+        "print(sum)\n",
+        "\n",
+        "sum2 = 2+ 10.897\n",
+        "print(sum2)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "MoSO9DsIJyab",
+        "outputId": "d9bc112b-1833-428d-9c3f-2106fa0feedb"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "abcd\n",
+            "12.897\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "fam2 = [[\"liz\", 1.73],\n",
+        "[\"emma\", 1.68],\n",
+        "[\"mom\", 1.71],\n",
+        "[\"dad\", 1.89]]\n",
+        "\n",
+        "print(fam2[3][1])\n",
+        "\n",
+        "print(fam2)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "D8tV4PoiK-Wf",
+        "outputId": "6d316b2e-6e3c-42b1-daa7-36c030f782ed"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1.89\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "fam1 = ['liz', 1.73, 'emma', 1.68, 'mom', 1.71, 'dad', 1.89]\n",
+        "print(fam1[1:3])\n",
+        "print(fam1[-1])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "oaO_vAQwK_Qo",
+        "outputId": "15f52da2-8ad3-4295-f7d4-dbdd3d11fdc0"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[1.73, 'emma']\n",
+            "1.89\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "fam = [\"liz\", 1.73, \"emma\", 1.68, \"mom\", 1.71, \"dad\", 1.89]\n",
+        "print(fam)\n",
+        "fam[7] = 1.86\n",
+        "print(fam)\n",
+        "\n",
+        "fam[0:2] = [\"Lisa\", 1.74]\n",
+        "print(fam)\n",
+        "\n",
+        "fam2 = fam + [\"Nasrat\",1.87]\n",
+        "fam2\n",
+        "\n",
+        "del(fam2[1])\n",
+        "print(fam2)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "tIiWnp88QRKg",
+        "outputId": "00499695-3222-4906-d7d0-9206a1092296"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['liz', 1.73, 'emma', 1.68, 'mom', 1.71, 'dad', 1.89]\n",
+            "['liz', 1.73, 'emma', 1.68, 'mom', 1.71, 'dad', 1.86]\n",
+            "['Lisa', 1.74, 'emma', 1.68, 'mom', 1.71, 'dad', 1.86]\n",
+            "['Lisa', 'emma', 1.68, 'mom', 1.71, 'dad', 1.86, 'Nasrat', 1.87]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "x = [\"a\",\"b\",\"c\"]\n",
+        "y = x\n",
+        "y[1] = \"Z\"\n",
+        "print(y)\n",
+        "print(x)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "lHS9AbftRsrt",
+        "outputId": "68e19fe5-9893-44cd-c837-6881ba7ab467"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['a', 'Z', 'c']\n",
+            "['a', 'Z', 'c']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "x = [\"a\",\"b\",\"c\"]\n",
+        "y = list(x)\n",
+        "y[1] = \"z\"\n",
+        "print(y)\n",
+        "print(x)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "MaUqhqABTWC-",
+        "outputId": "89ae64a2-738c-4242-ed50-1688057116ec"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['a', 'z', 'c']\n",
+            "['a', 'b', 'c']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "hall = 12.87\n",
+        "kit = 10.78\n",
+        "liv  = 11.67\n",
+        "bed = 10.23\n",
+        "bath = 9.5\n",
+        "\n",
+        "list = [hall, kit, liv, bed, bath]\n",
+        "print(list)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "bDruTsyxUYzX",
+        "outputId": "d9c8a09f-911f-408e-8d34-95d971054313"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[12.87, 10.78, 11.67, 10.23, 9.5]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n"
+      ],
+      "metadata": {
+        "id": "ytPVqNwJVA0E"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "hall = 12.87\n",
+        "kit = 10.78\n",
+        "liv  = 11.67\n",
+        "bed = 10.23\n",
+        "bath = 9.5\n",
+        "\n",
+        "areas = [\"hall\", hall, \"kit\", kit, \"liv\", liv, \"bed\", bed,\"bath\", bath]\n",
+        "print(areas)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "7874fade-9da2-4ece-e07f-f36f4a8e4448",
+        "id": "pW_ZoydCVRD-"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['hall', 12.87, 'kit', 10.78, 'liv', 11.67, 'bed', 10.23, 'bath', 9.5]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "hall = 12.87\n",
+        "kit = 10.78\n",
+        "liv  = 11.67\n",
+        "bed = 10.23\n",
+        "bath = 9.5\n",
+        "\n",
+        "house = [[\"halway\", hall],\n",
+        "         [\"kitchen\", kit],\n",
+        "         [\"living room\", liv],\n",
+        "         [\"bed room\", bed],\n",
+        "         [\"bathroom\", bath]]\n",
+        "\n",
+        "print(house)\n",
+        "print(type(house))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "rtdgpvj9Vq0H",
+        "outputId": "65311eae-ae49-443c-822e-bd0800bd8e2a"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[['halway', 12.87], ['kitchen', 10.78], ['living room', 11.67], ['bed room', 10.23], ['bathroom', 9.5]]\n",
+            "<class 'list'>\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "areas = [\"hallway\", 11.25, \"kitchen\", 18.0, \"living room\", 20.0, \"bedroom\", 10.75, \"bathroom\", 9.50]\n",
+        "print(areas[1])\n",
+        "print(areas[-1])\n",
+        "print(areas[5])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "HTcphanoWcDX",
+        "outputId": "f7536ec0-b7c0-4f97-a7d1-4e312c393620"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "11.25\n",
+            "9.5\n",
+            "20.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "areas = [\"hallway\", 11.25, \"kitchen\", 18.0, \"living room\", 20.0, \"bedroom\", 10.75, \"bathroom\", 9.50]\n",
+        "eat_sleep_area = areas[3] + areas[7]\n",
+        "print(eat_sleep_area)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "24qxsEp7Wy8J",
+        "outputId": "678570be-a95f-4724-c0c9-887184556d54"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "28.75\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "areas = [\"hallway\", 11.25, \"kitchen\", 18.0, \"living room\", 20.0, \"bedroom\", 10.75, \"bathroom\", 9.50]\n",
+        "downstairs = areas[0:6]\n",
+        "upstairs = areas[6:10]\n",
+        "\n",
+        "print(downstairs)\n",
+        "print(upstairs)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "bxYGGjc7XJPV",
+        "outputId": "f87bd22a-ce44-4634-8ef2-0ff2bffa995f"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['hallway', 11.25, 'kitchen', 18.0, 'living room', 20.0]\n",
+            "['bedroom', 10.75, 'bathroom', 9.5]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "areas = [\"hallway\", 11.25, \"kitchen\", 18.0, \"living room\", 20.0, \"bedroom\", 10.75, \"bathroom\", 9.50]\n",
+        "downstairs = areas[:6]\n",
+        "upstairs = areas[6:]\n",
+        "print(downstairs)\n",
+        "print(upstairs)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "WZJoMQrXXtkh",
+        "outputId": "cb8e3f10-e493-4dda-d05e-ee8ac50bf57a"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['hallway', 11.25, 'kitchen', 18.0, 'living room', 20.0]\n",
+            "['bedroom', 10.75, 'bathroom', 9.5]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "round(1.65,1)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "1EjGA4FCZHb-",
+        "outputId": "143e8a7e-450e-4555-c9b6-da82a568c665"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "1.6"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 56
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "areas = [\"hallway\", 11.25, \"kitchen\", 18.0, \"living room\", 20.0, \"bedroom\", 10.75, \"bathroom\", 9.50]\n",
+        "downstairs = areas[:6]\n",
+        "upstairs = areas[6:]\n",
+        "print(downstairs)\n",
+        "print(upstairs)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "VTPr0_G0UoIN",
+        "outputId": "a7d967bc-6cbf-47bd-d388-239fea284742"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['hallway', 11.25, 'kitchen', 18.0, 'living room', 20.0]\n",
+            "['bedroom', 10.75, 'bathroom', 9.5]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [],
+      "metadata": {
+        "id": "RNqM1afJK-_N"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "areas = [\"hallway\", 11.25, \"kitchen\", 18.0, \"living room\", 20.0, \"bedroom\", 10.75, \"bathroom\", 9.50]\n",
+        "areas[9] = 7.67\n",
+        "areas[4] = \"chill zone\"\n",
+        "print(areas)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Wripy1HEVhYW",
+        "outputId": "9f999c32-0a98-4647-c530-36d3e84619d7"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['hallway', 11.25, 'kitchen', 18.0, 'chill zone', 20.0, 'bedroom', 10.75, 'bathroom', 7.67]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "areas = [\"hallway\", 11.25, \"kitchen\", 18.0, \"chill zone\", 20.0, \"bedroom\", 10.75, \"bathroom\", 10.50]\n",
+        "areas = areas + [\"poolhouse\", 15.54]\n",
+        "areas_1 = list(areas)\n",
+        "areas_1 = areas_1 + [\"garage\", 20.35]\n",
+        "areas_2 = list(areas_1)\n",
+        "print(\"areas:\", areas)\n",
+        "print(\"areas_1:\", areas_1)\n",
+        "print(\"areas_2:\", areas_2)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "JsSAchFXV-lu",
+        "outputId": "1b770ea1-0948-4074-e1a7-4108e419fc3b"
+      },
+      "execution_count": 8,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "areas: ['hallway', 11.25, 'kitchen', 18.0, 'chill zone', 20.0, 'bedroom', 10.75, 'bathroom', 10.5, 'poolhouse', 15.54]\n",
+            "areas_1: ['hallway', 11.25, 'kitchen', 18.0, 'chill zone', 20.0, 'bedroom', 10.75, 'bathroom', 10.5, 'poolhouse', 15.54, 'garage', 20.35]\n",
+            "areas_2: ['hallway', 11.25, 'kitchen', 18.0, 'chill zone', 20.0, 'bedroom', 10.75, 'bathroom', 10.5, 'poolhouse', 15.54, 'garage', 20.35]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "areas = [\"hallway\", 11.25, \"kitchen\", 18.0,\"chill zone\", 20.0, \"bedroom\", 10.75,\"bathroom\", 10.50, \"poolhouse\", 24.5,\"garage\", 15.45]\n",
+        "del(areas[3])\n",
+        "del(areas[6])\n",
+        "print(areas)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "SxYGrObyYKIX",
+        "outputId": "17edd7e7-55a3-49a4-d28f-e6ce21cf5fee"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['hallway', 11.25, 'kitchen', 'chill zone', 20.0, 'bedroom', 'bathroom', 10.5, 'poolhouse', 24.5, 'garage', 15.45]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "ikbJvcgUYO-g"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [],
+      "metadata": {
+        "id": "pxTBeHRqY7OO"
+      }
+    }
+  ]
+}
